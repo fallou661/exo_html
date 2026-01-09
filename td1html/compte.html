@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte</title>
+    <style>
+        section {
+            margin-left: 25%;
+            width: 50%;
+        }
+
+        h4 {
+            color: black;
+            background-color: grey;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        li {
+            color: rgb(221, 26, 26);
+        }
+
+        input {
+            margin-left: 73%;
+            vertical-align: middle;
+            justify-items: left;
+        }
+        .ligne1{
+            background-color: rgb(206, 199, 199);
+            padding: 0.1px;
+        }
+        .ligne2{
+            background-color: rgb(207, 204, 204);
+            padding: 0.1px;
+              height: 30px;
+        }
+        .ligne3{
+            background-color: rgb(204, 197, 197);
+            padding: 0.1px;
+              height: 30px;
+        }
+        .ligne4{
+            background-color: rgb(197, 193, 193);
+            padding: 0.1px;
+            height: 30px;
+        }
+        .divbtn{
+            background-color: rgb(22, 140, 187);
+            border-color: rgb(31, 174, 231);
+            color: white;
+            padding: 5px;
+            margin: 5px;
+            
+        }
+        .green{
+            background-color: green;
+            border-color: green;
+            color: white;
+            margin: 5px;
+            margin-left: 45%;
+            padding: 5px;
+        }
+        .red{
+            background-color: red;
+            border-color: red;
+            color: white;
+            padding: 5px;
+        }
+        #ssl{
+            margin-left: 73%;
+            padding: 1px;
+            margin-right: 25%;
+            
+        }
+
+    </style>
+</head>
+
+<body>
+    <section>
+        <h4>Creation de votre compte d'acces</h4>
+        <ul>
+            <li>Tous les champs sont obligatoires</li>
+            <li>Le mot de passe doit contenir 8 caracteres minimum avec un melange de chiffes et de lettres</li>
+        </ul>
+        <fieldset>
+            <form action="">
+                <label for="">Type d'identifiant :</label>
+                <select id="ssl">
+                    <option value="" >Selectionnez le type d'identifiant</option><br>
+                    <option value="Numero de portable ">Numero de portable</option>
+                    <option value="Numero id">Numero id</option>
+                    <option value="CPI">CPI</option>
+                </select><br>
+                <div class="ligne1">
+                    <label for="">Votre identifiant :</label>
+                    <input type="text" placeholder="votre identifiant">
+                </div>
+                <div class="ligne">
+                    <label for="">Nom :</label>
+                    <input type="text" placeholder="Nom de famille">
+                </div>
+                <div class="ligne2">
+                    <label for="">Prenoms :</label>
+                    <input type="text" placeholder="Prenoms">
+                </div>
+                <div class="ligne">
+                    <label for="">Mot de passe :</label>
+                    <input type="password" placeholder="Mot de passe">
+                </div>
+                <div class="ligne3">
+                    <label for="">Confirmation du mot de passe :</label>
+                    <input type="text" placeholder="comfirmer votr mot de passe">
+                </div>
+                <div class="ligne">
+                    <label for="">E-mail Personnel :</label>
+                    <input type="text" placeholder="E-mail Personnel">
+                </div>
+                <div class="ligne4">
+                    <label for="">Captcha :</label>
+                    <input type="text" placeholder="Saisissezles caracteres ci-dessous">
+                </div>
+                <div>
+                <button class="divbtn">Regenerer</button>
+                </div>
+        </fieldset>
+        <button class="green">Valider</button>
+        <button class="red">Annuler</button>
+    </section>
+</body>
+
+</html>
